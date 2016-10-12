@@ -1,0 +1,1 @@
+Virtual bus for connection scilab(matlab) with another application by sockets and other interfaces in future.
